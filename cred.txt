@@ -1,0 +1,1 @@
+ssh -i Azure-aws-demo-uk-dnd.pem cmuser@20.117.105.55
